@@ -27,4 +27,5 @@ export const TARGETS = [
   { name: "interview-room", url: "https://interview-room.pages.dev/", expectStatus: 200 },
   { name: "applytrack", url: "https://applytrack.pages.dev/", expectStatus: 200 },
   { name: "setupcord", url: "https://setupcord.pages.dev/health", expectStatus: 200 },
+  { name: "stackfall", url: "https://stack-fall.pages.dev/", expectStatus: 200 },
 ];

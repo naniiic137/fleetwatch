@@ -106,3 +106,7 @@ targets:
     url: https://setupcord.pages.dev/health
     expect_status: 200
     expect_keyword: '"ok":true'
+  - name: stackfall
+    url: https://stack-fall.pages.dev/
+    expect_status: 200
+    expect_keyword: "Stackfall"
