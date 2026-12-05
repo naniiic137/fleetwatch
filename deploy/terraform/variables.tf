@@ -129,6 +129,8 @@ variable "targets" {
     { name = "applytrack", url = "https://applytrack.pages.dev/", expect_keyword = "ApplyTrack" },
     { name = "setupcord", url = "https://setupcord.pages.dev/health", expect_keyword = "\"ok\":true" },
     { name = "stackfall", url = "https://stack-fall.pages.dev/", expect_keyword = "Stackfall" },
+    { name = "patchping", url = "https://patchping.pages.dev/", expect_keyword = "PatchPing" },
+    { name = "patchping-health", url = "https://patchping.pages.dev/health", expect_keyword = "\"ok\":true" },
   ]
 
   validation {
