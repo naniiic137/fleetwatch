@@ -105,7 +105,7 @@ variable "targets" {
     expect_keyword = optional(string, "")
   }))
   default = [
-    { name = "portfolio", url = "https://www.hamzabenismail.cloud-ip.cc", expect_keyword = "Hamza Ben Ismail" },
+    { name = "portfolio", url = "https://hamzabenismail.uk", expect_keyword = "Hamza Ben Ismail" },
     { name = "chkobba", url = "https://chkooba.pages.dev", expect_keyword = "Chkobba" },
     { name = "kalak", url = "https://kalaktn.pages.dev", expect_keyword = "Kalak" },
     { name = "fog-chess", url = "https://fog-chess-game.pages.dev", expect_keyword = "Fog Chess" },

@@ -15,7 +15,7 @@
 
 targets:
   - name: portfolio
-    url: https://www.hamzabenismail.cloud-ip.cc
+    url: https://hamzabenismail.uk
     expect_status: 200
     expect_keyword: "Hamza Ben Ismail"
   - name: chkobba

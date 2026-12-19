@@ -4,7 +4,7 @@
 // the Worker well inside the free plan's CPU time limit.)
 
 export const TARGETS = [
-  { name: "portfolio", url: "https://www.hamzabenismail.cloud-ip.cc", expectStatus: 200 },
+  { name: "portfolio", url: "https://hamzabenismail.uk", expectStatus: 200 },
   { name: "chkobba", url: "https://chkooba.pages.dev", expectStatus: 200 },
   { name: "kalak", url: "https://kalaktn.pages.dev", expectStatus: 200 },
   { name: "fog-chess", url: "https://fog-chess-game.pages.dev", expectStatus: 200 },

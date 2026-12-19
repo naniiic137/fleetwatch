@@ -27,7 +27,7 @@ config:
 # Same list as targets.yaml at the repository root.
 targets:
   - name: portfolio
-    url: https://www.hamzabenismail.cloud-ip.cc
+    url: https://hamzabenismail.uk
     expect_status: 200
     expect_keyword: "Hamza Ben Ismail"
   - name: chkobba
