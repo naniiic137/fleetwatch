@@ -130,6 +130,14 @@ targets:
     url: https://patchping.pages.dev/health
     expect_status: 200
     expect_keyword: '"ok":true'
+  - name: salvoverse
+    url: https://salvoverse.pages.dev/
+    expect_status: 200
+    expect_keyword: "Salvoverse"
+  - name: tetherchat
+    url: https://tetherchat.pages.dev/
+    expect_status: 200
+    expect_keyword: "Tetherchat"
 
 service:
   type: ClusterIP

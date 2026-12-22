@@ -131,6 +131,8 @@ variable "targets" {
     { name = "stackfall", url = "https://stack-fall.pages.dev/", expect_keyword = "Stackfall" },
     { name = "patchping", url = "https://patchping.pages.dev/", expect_keyword = "PatchPing" },
     { name = "patchping-health", url = "https://patchping.pages.dev/health", expect_keyword = "\"ok\":true" },
+    { name = "salvoverse", url = "https://salvoverse.pages.dev/", expect_keyword = "Salvoverse" },
+    { name = "tetherchat", url = "https://tetherchat.pages.dev/", expect_keyword = "Tetherchat" },
   ]
 
   validation {

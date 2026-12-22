@@ -30,4 +30,6 @@ export const TARGETS = [
   { name: "stackfall", url: "https://stack-fall.pages.dev/", expectStatus: 200 },
   { name: "patchping", url: "https://patchping.pages.dev/", expectStatus: 200 },
   { name: "patchping-health", url: "https://patchping.pages.dev/health", expectStatus: 200 },
+  { name: "salvoverse", url: "https://salvoverse.pages.dev/", expectStatus: 200 },
+  { name: "tetherchat", url: "https://tetherchat.pages.dev/", expectStatus: 200 },
 ];
